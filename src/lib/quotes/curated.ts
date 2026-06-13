@@ -1,0 +1,61 @@
+import type { Quote } from "@/types/quote";
+
+export const CURATED_QUOTES: Quote[] = [
+  { id: "1", text: "The only way to do great work is to love what you do.", author: "Steve Jobs", category: "purpose", source: "curated" },
+  { id: "2", text: "In the middle of every difficulty lies opportunity.", author: "Albert Einstein", category: "resilience", source: "curated" },
+  { id: "3", text: "It does not matter how slowly you go as long as you do not stop.", author: "Confucius", category: "perseverance", source: "curated" },
+  { id: "4", text: "Believe you can and you're halfway there.", author: "Theodore Roosevelt", category: "confidence", source: "curated" },
+  { id: "5", text: "The future belongs to those who believe in the beauty of their dreams.", author: "Eleanor Roosevelt", category: "dreams", source: "curated" },
+  { id: "6", text: "Success is not final, failure is not fatal: it is the courage to continue that counts.", author: "Winston Churchill", category: "resilience", source: "curated" },
+  { id: "7", text: "What lies behind us and what lies before us are tiny matters compared to what lies within us.", author: "Ralph Waldo Emerson", category: "inner-strength", source: "curated" },
+  { id: "8", text: "The best time to plant a tree was twenty years ago. The second best time is now.", author: "Chinese Proverb", category: "action", source: "curated" },
+  { id: "9", text: "You miss 100% of the shots you don't take.", author: "Wayne Gretzky", category: "action", source: "curated" },
+  { id: "10", text: "Happiness is not something ready made. It comes from your own actions.", author: "Dalai Lama", category: "happiness", source: "curated" },
+  { id: "11", text: "The mind is everything. What you think you become.", author: "Buddha", category: "mindset", source: "curated" },
+  { id: "12", text: "Do not go where the path may lead, go instead where there is no path and leave a trail.", author: "Ralph Waldo Emerson", category: "courage", source: "curated" },
+  { id: "13", text: "Life is 10% what happens to us and 90% how we react to it.", author: "Charles R. Swindoll", category: "mindset", source: "curated" },
+  { id: "14", text: "The only impossible journey is the one you never begin.", author: "Tony Robbins", category: "action", source: "curated" },
+  { id: "15", text: "Everything you've ever wanted is on the other side of fear.", author: "George Addair", category: "courage", source: "curated" },
+  { id: "16", text: "Strive not to be a success, but rather to be of value.", author: "Albert Einstein", category: "purpose", source: "curated" },
+  { id: "17", text: "The greatest glory in living lies not in never falling, but in rising every time we fall.", author: "Nelson Mandela", category: "resilience", source: "curated" },
+  { id: "18", text: "Your time is limited, don't waste it living someone else's life.", author: "Steve Jobs", category: "authenticity", source: "curated" },
+  { id: "19", text: "If you want to lift yourself up, lift up someone else.", author: "Booker T. Washington", category: "kindness", source: "curated" },
+  { id: "20", text: "The way to get started is to quit talking and begin doing.", author: "Walt Disney", category: "action", source: "curated" },
+  { id: "21", text: "Spread love everywhere you go. Let no one ever come to you without leaving happier.", author: "Mother Teresa", category: "kindness", source: "curated" },
+  { id: "22", text: "When you reach the end of your rope, tie a knot in it and hang on.", author: "Franklin D. Roosevelt", category: "perseverance", source: "curated" },
+  { id: "23", text: "Tell me and I forget. Teach me and I remember. Involve me and I learn.", author: "Benjamin Franklin", category: "growth", source: "curated" },
+  { id: "24", text: "The only limit to our realization of tomorrow is our doubts of today.", author: "Franklin D. Roosevelt", category: "confidence", source: "curated" },
+  { id: "25", text: "It is during our darkest moments that we must focus to see the light.", author: "Aristotle", category: "hope", source: "curated" },
+  { id: "26", text: "Whoever is happy will make others happy too.", author: "Anne Frank", category: "happiness", source: "curated" },
+  { id: "27", text: "Do one thing every day that scares you.", author: "Eleanor Roosevelt", category: "courage", source: "curated" },
+  { id: "28", text: "Well done is better than well said.", author: "Benjamin Franklin", category: "action", source: "curated" },
+  { id: "29", text: "The secret of getting ahead is getting started.", author: "Mark Twain", category: "action", source: "curated" },
+  { id: "30", text: "You are never too old to set another goal or to dream a new dream.", author: "C.S. Lewis", category: "dreams", source: "curated" },
+  { id: "31", text: "Light tomorrow with today.", author: "Elizabeth Barrett Browning", category: "hope", source: "curated" },
+  { id: "32", text: "Keep your face always toward the sunshine—and shadows will fall behind you.", author: "Walt Whitman", category: "optimism", source: "curated" },
+  { id: "33", text: "Act as if what you do makes a difference. It does.", author: "William James", category: "purpose", source: "curated" },
+  { id: "34", text: "What we think, we become.", author: "Buddha", category: "mindset", source: "curated" },
+  { id: "35", text: "The only person you are destined to become is the person you decide to be.", author: "Ralph Waldo Emerson", category: "authenticity", source: "curated" },
+  { id: "36", text: "Go confidently in the direction of your dreams. Live the life you have imagined.", author: "Henry David Thoreau", category: "dreams", source: "curated" },
+  { id: "37", text: "When one door of happiness closes, another opens.", author: "Helen Keller", category: "hope", source: "curated" },
+  { id: "38", text: "Never let the fear of striking out keep you from playing the game.", author: "Babe Ruth", category: "courage", source: "curated" },
+  { id: "39", text: "You define your own life. Don't let other people write your script.", author: "Oprah Winfrey", category: "authenticity", source: "curated" },
+  { id: "40", text: "The purpose of our lives is to be happy.", author: "Dalai Lama", category: "happiness", source: "curated" },
+  { id: "41", text: "Turn your wounds into wisdom.", author: "Oprah Winfrey", category: "growth", source: "curated" },
+  { id: "42", text: "Dream big and dare to fail.", author: "Norman Vaughan", category: "dreams", source: "curated" },
+  { id: "43", text: "Limitations live only in our minds. But if we use our imaginations, our possibilities become limitless.", author: "Jamie Paolinetti", category: "mindset", source: "curated" },
+  { id: "44", text: "You are braver than you believe, stronger than you seem, and smarter than you think.", author: "A.A. Milne", category: "confidence", source: "curated" },
+  { id: "45", text: "Every moment is a fresh beginning.", author: "T.S. Eliot", category: "hope", source: "curated" },
+  { id: "46", text: "Nothing is impossible. The word itself says 'I'm possible!'", author: "Audrey Hepburn", category: "confidence", source: "curated" },
+  { id: "47", text: "The best revenge is massive success.", author: "Frank Sinatra", category: "perseverance", source: "curated" },
+  { id: "48", text: "It always seems impossible until it's done.", author: "Nelson Mandela", category: "perseverance", source: "curated" },
+  { id: "49", text: "Don't watch the clock; do what it does. Keep going.", author: "Sam Levenson", category: "perseverance", source: "curated" },
+  { id: "50", text: "A champion is defined not by their wins but by how they can recover when they fall.", author: "Serena Williams", category: "resilience", source: "curated" },
+];
+
+export function getRandomQuote(excludeId?: string): Quote {
+  const pool = excludeId
+    ? CURATED_QUOTES.filter((q) => q.id !== excludeId)
+    : CURATED_QUOTES;
+  return pool[Math.floor(Math.random() * pool.length)];
+}
